@@ -1,0 +1,2 @@
+# one public post URL or id per line
+https://x.com/example/status/1234567890
